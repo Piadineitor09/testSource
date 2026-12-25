@@ -1,0 +1,11 @@
+{
+  "packages": [
+    {
+      "id": "org.csweb.tv",
+      "title": "CSWeb TV",
+      "iconUri": "https://raw.githubusercontent.com/sostk/cloudstream-webos-native/main/apps/csweb-tv/packaging/icons/largeIcon.png",
+      "manifestUrl": "https://github.com/sostk/cloudstream-webos-native/releases/latest/download/org.csweb.tv.slim.manifest.json",
+      "shortDescription": "CloudStream extensions on webOS"
+    }
+  ]
+}
